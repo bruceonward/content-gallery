@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>出海服务内容库 · Content Library</title>
+<style>
+:root{--brand:#005F63;--brand-d:#004246;--brand-l:#e6f2f2;--ink:#17222c;--gray:#5b6c79;--line:#e1e7eb;--bg:#f6f8fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.6}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.hd{max-width:1120px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:12px}
+.logo{width:32px;height:32px;border-radius:7px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.brand-t{font-weight:700;font-size:15px}.brand-s{font-size:11px;color:#8a99a5;letter-spacing:.5px}
+.badge-demo{margin-left:auto;background:#fff7e6;color:#a35a00;border:1px solid #ffd591;padding:4px 10px;border-radius:5px;font-size:11px}
+main{max-width:1120px;margin:auto;padding:32px 24px 64px}
+h1{font-size:26px;margin:0 0 8px}.sub{color:var(--gray);margin:0 0 28px;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:28px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:9px;padding:16px 18px}
+.stat b{display:block;font-size:24px;color:var(--brand);line-height:1.1}.stat span{font-size:12px;color:var(--gray)}
+.toolbar{background:#fff;border:1px solid var(--line);border-radius:9px;padding:14px;margin-bottom:20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input,select{border:1px solid var(--line);border-radius:6px;padding:8px 10px;font-size:13px;font-family:inherit;background:#fff;outline:none}
+input:focus,select:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-l)}
+#q{flex:1;min-width:200px}.
+tag{padding:3px 8px;border-radius:4px;background:#eef2f5;color:#5b6c79;font-size:11px;white-space:nowrap}
+.tag.brand{background:var(--brand-l);color:var(--brand)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:9px;padding:18px;cursor:pointer;transition:.15s}
+.card:hover{border-color:var(--brand);box-shadow:0 4px 16px rgba(0,95,99,.08);transform:translateY(-1px)}
+.card h3{margin:0 0 8px;font-size:15px;line-height:1.45}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.card p{margin:0;color:var(--gray);font-size:12.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .foot{margin-top:12px;padding-top:12px;border-top:1px solid #f0f3f5;display:flex;justify-content:space-between;font-size:11px;color:#9aa7b1}
+.empty{text-align:center;padding:60px;color:var(--gray)}
+.overlay{position:fixed;inset:0;background:rgba(15,42,50,.4);z-index:50;display:none;align-items:flex-start;justify-content:center;padding:40px 16px}
+.overlay.on{display:flex}
+.modal{background:#fff;border-radius:12px;width:min(760px,100%);max-height:88vh;overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.18)}
+.modal-h{padding:22px 26px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:2}
+.modal-h h2{margin:0 0 8px;font-size:20px;line-height:1.4}
+.close{float:right;border:0;background:#f0f3f5;width:28px;height:28px;border-radius:6px;cursor:pointer;font-size:16px;color:var(--gray)}
+.modal-b{padding:24px 26px 40px}
+.prose h1{font-size:22px}.prose h2{font-size:17px;border-left:3px solid var(--brand);padding-left:10px;margin-top:24px}.prose h3{font-size:15px}
+.prose blockquote{background:#f6f8fa;border-left:3px solid #8fc7c8;margin:14px 0;padding:10px 14px;color:var(--gray);border-radius:0 5px 5px 0}
+.prose a{color:var(--brand)}.prose hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+.prose li{margin:4px 0}footer{text-align:center;color:#9aa7b1;font-size:11px;padding:32px 20px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header><div class="hd">
+<div class="logo">C</div>
+<div><div class="brand-t">出海服务内容库</div><div class="brand-s">CONTENT LIBRARY · 东南亚出海服务</div></div>
+<span class="badge-demo">示例演示内容</span>
+</div></header>
+<main>
+<h1>内容库</h1>
+<p class="sub">企业出海服务知识整理 · 覆盖印尼及东南亚市场的注册、财税、认证、物流与运营实务</p>
+<div class="stats">
+<div class="stat"><b id="s1">0</b><span>内容总数</span></div>
+<div class="stat"><b id="s2">0</b><span>覆盖国家/地区</span></div>
+<div class="stat"><b id="s3">0</b><span>业务分类</span></div>
+<div class="stat"><b id="s4">0</b><span>内容标签</span></div>
+</div>
+<div class="toolbar">
+<input id="q" placeholder="搜索标题、摘要、正文、标签…">
+<select id="fCountry"><option value="">全部国家</option></select>
+<select id="fType"><option value="">全部内容类型</option></select>
+<select id="fTag"><option value="">全部标签</option></select>
+<span id="count" style="font-size:12px;color:#8a99a5;margin-left:auto"></span>
+</div>
+<div class="cards" id="cards"></div>
+</main>
+<div class="overlay" id="overlay"><div class="modal">
+<div class="modal-h"><button class="close" onclick="closeModal()">×</button><h2 id="mTitle"></h2><div id="mMeta" class="meta"></div></div>
+<div class="modal-b prose" id="mBody"></div>
+</div></div>
+<footer>本页内容为系统演示示例，仅供内部参考，实际业务请以官方最新政策为准。</footer>
+<script>
+const DATA = [{"id":"CNT-MXH2S5ER-9SOSA","title":"中国企业如何在印尼注册一家公司？","summary":"示例摘要：围绕「中国企业如何在印尼注册一家公司？」梳理关键流程与常见风险点，帮助出海企业快速建立认知框架。","body":"<p><h1>中国企业如何在印尼注册一家公司？</h1></p><p><blockquote>以下内容为系统初始化时生成的<strong>示例内容</strong>，仅用于功能测试，不代表真实业务结论。</blockquote></p><p><h2>背景</h2></p><p>企业在东南亚开展业务时，首先需要明确当地的法律、税务与市场准入要求。不同国家的规则差异较大，建议结合具体业务场景逐项核实。</p><p><h2>关键要点</h2>\n<ol><li>明确公司主体形式与股东结构</li>\n<li>核对注册资本与经营范围要求</li>\n<li>完成税务注册与年度申报义务</li>\n<li>根据产品类别办理对应认证</li>\n</ol>\n<h2>建议</h2>\n<ul><li>在操作前查阅官方最新政策</li>\n<li>保留完整的申请材料与审批记录</li>\n<li>建立定期复查机制，避免政策变化带来的风险</li>\n</ul>\n<hr></p><p><em>示例内容 · 可在系统设置中一键清除</em></p>","country":"印尼","business":"企业注册","type":"干货教程","audience":"出海创业者","tags":["认证","税务合规","清关"],"platforms":["抖音","官方网站"],"owner":"林悦","updated":"2026-12-09","status":"已发布"},{"id":"CNT-MXH2S5ER-PX2UN","title":"为什么我们选择东南亚市场创业？","summary":"示例摘要：围绕「为什么我们选择东南亚市场创业？」梳理关键流程与常见风险点，帮助出海企业快速建立认知框架。","body":"<p><h1>为什么我们选择东南亚市场创业？</h1></p><p><blockquote>以下内容为系统初始化时生成的<strong>示例内容</strong>，仅用于功能测试，不代表真实业务结论。</blockquote></p><p><h2>背景</h2></p><p>企业在东南亚开展业务时，首先需要明确当地的法律、税务与市场准入要求。不同国家的规则差异较大，建议结合具体业务场景逐项核实。</p><p><h2>关键要点</h2>\n<ol><li>明确公司主体形式与股东结构</li>\n<li>核对注册资本与经营范围要求</li>\n<li>完成税务注册与年度申报义务</li>\n<li>根据产品类别办理对应认证</li>\n</ol>\n<h2>建议</h2>\n<ul><li>在操作前查阅官方最新政策</li>\n<li>保留完整的申请材料与审批记录</li>\n<li>建立定期复查机制，避免政策变化带来的风险</li>\n</ul>\n<hr></p><p><em>示例内容 · 可在系统设置中一键清除</em></p>","country":"东南亚综合","business":"出海认知","type":"观点分享","audience":"出海创业者","tags":["税务合规","注册流程","PMA"],"platforms":["小红书","微信公众号","知乎"],"owner":"陈晓","updated":"2026-12-10","status":"已发布"},{"id":"CNT-MXH2S5ES-9T72F","title":"印尼外资公司PMA和本地公司的区别","summary":"示例摘要：围绕「印尼外资公司PMA和本地公司的区别」梳理关键流程与常见风险点，帮助出海企业快速建立认知框架。","body":"<p><h1>印尼外资公司PMA和本地公司的区别</h1></p><p><blockquote>以下内容为系统初始化时生成的<strong>示例内容</strong>，仅用于功能测试，不代表真实业务结论。</blockquote></p><p><h2>背景</h2></p><p>企业在东南亚开展业务时，首先需要明确当地的法律、税务与市场准入要求。不同国家的规则差异较大，建议结合具体业务场景逐项核实。</p><p><h2>关键要点</h2>\n<ol><li>明确公司主体形式与股东结构</li>\n<li>核对注册资本与经营范围要求</li>\n<li>完成税务注册与年度申报义务</li>\n<li>根据产品类别办理对应认证</li>\n</ol>\n<h2>建议</h2>\n<ul><li>在操作前查阅官方最新政策</li>\n<li>保留完整的申请材料与审批记录</li>\n<li>建立定期复查机制，避免政策变化带来的风险</li>\n</ul>\n<hr></p><p><em>示例内容 · 可在系统设置中一键清除</em></p>","country":"印尼","business":"企业注册","type":"对比分析","audience":"企业管理者","tags":["避坑","清关","跨境电商"],"platforms":["小红书","微信公众号","知乎"],"owner":"周航","updated":"2026-12-08","status":"创作中"},{"id":"CNT-MXH2S5ES-2GN0K","title":"印尼公司注册后，每年需要做哪些申报？","summary":"示例摘要：围绕「印尼公司注册后，每年需要做哪些申报？」梳理关键流程与常见风险点，帮助出海企业快速建立认知框架。","body":"<p><h1>印尼公司注册后，每年需要做哪些申报？</h1></p><p><blockquote>以下内容为系统初始化时生成的<strong>示例内容</strong>，仅用于功能测试，不代表真实业务结论。</blockquote></p><p><h2>背景</h2></p><p>企业在东南亚开展业务时，首先需要明确当地的法律、税务与市场准入要求。不同国家的规则差异较大，建议结合具体业务场景逐项核实。</p><p><h2>关键要点</h2>\n<ol><li>明确公司主体形式与股东结构</li>\n<li>核对注册资本与经营范围要求</li>\n<li>完成税务注册与年度申报义务</li>\n<li>根据产品类别办理对应认证</li>\n</ol>\n<h2>建议</h2>\n<ul><li>在操作前查阅官方最新政策</li>\n<li>保留完整的申请材料与审批记录</li>\n<li>建立定期复查机制，避免政策变化带来的风险</li>\n</ul>\n<hr></p><p><em>示例内容 · 可在系统设置中一键清除</em></p>","country":"印尼","business":"财税服务","type":"政策解读","audience":"企业管理者","tags":["税务合规","注册流程","PMA"],"platforms":["抖音","官方网站"],"owner":"陈晓","updated":"2026-12-07","status":"待审核"},{"id":"CNT-MXH2S5ES-7AADP","title":"电子产品进入印尼，需要哪些认证？","summary":"示例摘要：围绕「电子产品进入印尼，需要哪些认证？」梳理关键流程与常见风险点，帮助出海企业快速建立认知框架。","body":"<p><h1>电子产品进入印尼，需要哪些认证？</h1></p><p><blockquote>以下内容为系统初始化时生成的<strong>示例内容</strong>，仅用于功能测试，不代表真实业务结论。</blockquote></p><p><h2>背景</h2></p><p>企业在东南亚开展业务时，首先需要明确当地的法律、税务与市场准入要求。不同国家的规则差异较大，建议结合具体业务场景逐项核实。</p><p><h2>关键要点</h2>\n<ol><li>明确公司主体形式与股东结构</li>\n<li>核对注册资本与经营范围要求</li>\n<li>完成税务注册与年度申报义务</li>\n<li>根据产品类别办理对应认证</li>\n</ol>\n<h2>建议</h2>\n<ul><li>在操作前查阅官方最新政策</li>\n<li>保留完整的申请材料与审批记录</li>\n<li>建立定期复查机制，避免政策变化带来的风险</li>\n</ul>\n<hr></p><p><em>示例内容 · 可在系统设置中一键清除</em></p>","country":"印尼","business":"产品认证","type":"知识科普","audience":"工厂","tags":["认证","税务合规","清关"],"platforms":["小红书","微信公众号","知乎"],"owner":"林悦","updated":"2026-12-06","status":"待发布"},{"id":"CNT-MXH2S5ES-B1QA9","title":"印尼POSTEL认证是什么？","summary":"示例摘要：围绕「印尼POSTEL认证是什么？」梳理关键流程与常见风险点，帮助出海企业快速建立认知框架。","body":"<p><h1>印尼POSTEL认证是什么？</h1></p><p><blockquote>以下内容为系统初始化时生成的<strong>示例内容</strong>，仅用于功能测试，不代表真实业务结论。</blockquote></p><p><h2>背景</h2></p><p>企业在东南亚开展业务时，首先需要明确当地的法律、税务与市场准入要求。不同国家的规则差异较大，建议结合具体业务场景逐项核实。</p><p><h2>关键要点</h2>\n<ol><li>明确公司主体形式与股东结构</li>\n<li>核对注册资本与经营范围要求</li>\n<li>完成税务注册与年度申报义务</li>\n<li>根据产品类别办理对应认证</li>\n</ol>\n<h2>建议</h2>\n<ul><li>在操作前查阅官方最新政策</li>\n<li>保留完整的申请材料与审批记录</li>\n<li>建立定期复查机制，避免政策变化带来的风险</li>\n</ul>\n<hr></p><p><em>示例内容 · 可在系统设置中一键清除</em></p>","country":"印尼","business":"产品认证","type":"知识科普","audience":"工厂","tags":["避坑","清关","跨境电商"],"platforms":["抖音","官方网站"],"owner":"周航","updated":"2026-12-05","status":"已发布"},{"id":"CNT-MXH2S5ES-4I39Y","title":"印尼进口关税与Form E的关系","summary":"示例摘要：围绕「印尼进口关税与Form E的关系」梳理关键流程与常见风险点，帮助出海企业快速建立认知框架。","body":"<p><h1>印尼进口关税与Form E的关系</h1></p><p><blockquote>以下内容为系统初始化时生成的<strong>示例内容</strong>，仅用于功能测试，不代表真实业务结论。</blockquote></p><p><h2>背景</h2></p><p>企业在东南亚开展业务时，首先需要明确当地的法律、税务与市场准入要求。不同国家的规则差异较大，建议结合具体业务场景逐项核实。</p><p><h2>关键要点</h2>\n<ol><li>明确公司主体形式与股东结构</li>\n<li>核对注册资本与经营范围要求</li>\n<li>完成税务注册与年度申报义务</li>\n<li>根据产品类别办理对应认证</li>\n</ol>\n<h2>建议</h2>\n<ul><li>在操作前查阅官方最新政策</li>\n<li>保留完整的申请材料与审批记录</li>\n<li>建立定期复查机制，避免政策变化带来的风险</li>\n</ul>\n<hr></p><p><em>示例内容 · 可在系统设置中一键清除</em></p>","country":"印尼","business":"进口清关","type":"干货教程","audience":"贸易公司","tags":["税务合规","注册流程","PMA"],"platforms":[],"owner":"陈晓","updated":"2026-12-04","status":"待更新"},{"id":"CNT-MXH2S5ES-3BMFU","title":"东南亚电商本土店和跨境店的区别","summary":"示例摘要：围绕「东南亚电商本土店和跨境店的区别」梳理关键流程与常见风险点，帮助出海企业快速建立认知框架。","body":"<p><h1>东南亚电商本土店和跨境店的区别</h1></p><p><blockquote>以下内容为系统初始化时生成的<strong>示例内容</strong>，仅用于功能测试，不代表真实业务结论。</blockquote></p><p><h2>背景</h2></p><p>企业在东南亚开展业务时，首先需要明确当地的法律、税务与市场准入要求。不同国家的规则差异较大，建议结合具体业务场景逐项核实。</p><p><h2>关键要点</h2>\n<ol><li>明确公司主体形式与股东结构</li>\n<li>核对注册资本与经营范围要求</li>\n<li>完成税务注册与年度申报义务</li>\n<li>根据产品类别办理对应认证</li>\n</ol>\n<h2>建议</h2>\n<ul><li>在操作前查阅官方最新政策</li>\n<li>保留完整的申请材料与审批记录</li>\n<li>建立定期复查机制，避免政策变化带来的风险</li>\n</ul>\n<hr></p><p><em>示例内容 · 可在系统设置中一键清除</em></p>","country":"东南亚综合","business":"电商服务","type":"对比分析","audience":"跨境电商卖家","tags":["认证","税务合规","清关"],"platforms":[],"owner":"林悦","updated":"2026-12-03","status":"已发布"},{"id":"CNT-MXH2S5ES-DSB54","title":"我们如何从零开始拓展印尼线下渠道？","summary":"示例摘要：围绕「我们如何从零开始拓展印尼线下渠道？」梳理关键流程与常见风险点，帮助出海企业快速建立认知框架。","body":"<p><h1>我们如何从零开始拓展印尼线下渠道？</h1></p><p><blockquote>以下内容为系统初始化时生成的<strong>示例内容</strong>，仅用于功能测试，不代表真实业务结论。</blockquote></p><p><h2>背景</h2></p><p>企业在东南亚开展业务时，首先需要明确当地的法律、税务与市场准入要求。不同国家的规则差异较大，建议结合具体业务场景逐项核实。</p><p><h2>关键要点</h2>\n<ol><li>明确公司主体形式与股东结构</li>\n<li>核对注册资本与经营范围要求</li>\n<li>完成税务注册与年度申报义务</li>\n<li>根据产品类别办理对应认证</li>\n</ol>\n<h2>建议</h2>\n<ul><li>在操作前查阅官方最新政策</li>\n<li>保留完整的申请材料与审批记录</li>\n<li>建立定期复查机制，避免政策变化带来的风险</li>\n</ul>\n<hr></p><p><em>示例内容 · 可在系统设置中一键清除</em></p>","country":"印尼","business":"线下渠道","type":"实战经验","audience":"国内品牌商","tags":["避坑","清关","跨境电商"],"platforms":[],"owner":"周航","updated":"2026-12-02","status":"创作中"},{"id":"CNT-MXH2S5ES-6M8SB","title":"中国品牌出海为什么需要本地团队？","summary":"示例摘要：围绕「中国品牌出海为什么需要本地团队？」梳理关键流程与常见风险点，帮助出海企业快速建立认知框架。","body":"<p><h1>中国品牌出海为什么需要本地团队？</h1></p><p><blockquote>以下内容为系统初始化时生成的<strong>示例内容</strong>，仅用于功能测试，不代表真实业务结论。</blockquote></p><p><h2>背景</h2></p><p>企业在东南亚开展业务时，首先需要明确当地的法律、税务与市场准入要求。不同国家的规则差异较大，建议结合具体业务场景逐项核实。</p><p><h2>关键要点</h2>\n<ol><li>明确公司主体形式与股东结构</li>\n<li>核对注册资本与经营范围要求</li>\n<li>完成税务注册与年度申报义务</li>\n<li>根据产品类别办理对应认证</li>\n</ol>\n<h2>建议</h2>\n<ul><li>在操作前查阅官方最新政策</li>\n<li>保留完整的申请材料与审批记录</li>\n<li>建立定期复查机制，避免政策变化带来的风险</li>\n</ul>\n<hr></p><p><em>示例内容 · 可在系统设置中一键清除</em></p>","country":"东南亚综合","business":"本地团队","type":"观点分享","audience":"国内品牌商","tags":["税务合规","注册流程","PMA"],"platforms":[],"owner":"陈晓","updated":"2026-12-01","status":"选题储备"}];
+const COUNTRIES = ["东南亚综合","印尼"];
+const TYPES = ["实战经验","对比分析","干货教程","政策解读","知识科普","观点分享"];
+const TAGS = ["PMA","注册流程","清关","税务合规","认证","跨境电商","避坑"];
+
+document.getElementById('s1').textContent=DATA.length;
+document.getElementById('s2').textContent=COUNTRIES.length;
+document.getElementById('s3').textContent=TYPES.length;
+document.getElementById('s4').textContent=TAGS.length;
+COUNTRIES.forEach(c=>document.getElementById('fCountry').add(new Option(c,c)));
+TYPES.forEach(t=>document.getElementById('fType').add(new Option(t,t)));
+TAGS.forEach(t=>document.getElementById('fTag').add(new Option(t,t)));
+function render(){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const c=document.getElementById('fCountry').value, t=document.getElementById('fType').value, g=document.getElementById('fTag').value;
+  const list=DATA.filter(x=>(!c||x.country===c)&&(!t||x.type===t)&&(!g||x.tags.includes(g))&&(!q||[x.title,x.summary,x.body,x.country,x.business].join(' ').toLowerCase().includes(q)));
+  document.getElementById('count').textContent=list.length+' 篇';
+  document.getElementById('cards').innerHTML=list.length?list.map((x,i)=>`<div class="card" onclick="openModal(${DATA.indexOf(x)})">
+<h3>${esc(x.title)}</h3><div class="meta"><span class="tag brand">${esc(x.country)}</span><span class="tag">${esc(x.business)}</span><span class="tag">${esc(x.type)}</span></div>
+<p>${esc(x.summary)}</p><div class="foot"><span>${x.tags.slice(0,3).map(y=>'#'+esc(y)).join(' ')}</span><span>${x.updated}</span></div></div>`).join(''):'<div class="empty">没有符合条件的内容</div>';
+}
+function esc(s){return String(s??'').replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]))}
+function openModal(i){const x=DATA[i];document.getElementById('mTitle').textContent=x.title;
+document.getElementById('mMeta').innerHTML=['<span class="tag brand">'+esc(x.country)+'</span>','<span class="tag">'+esc(x.business)+'</span>','<span class="tag">'+esc(x.type)+'</span>',...(x.tags.map(y=>'<span class="tag">#'+esc(y)+'</span>'))].join('');
+document.getElementById('mBody').innerHTML=x.body+'<hr><p style="color:#9aa7b1;font-size:12px">负责人：'+esc(x.owner)+' · 最后更新：'+x.updated+'</p>';
+document.getElementById('overlay').classList.add('on');document.body.style.overflow='hidden'}
+function closeModal(){document.getElementById('overlay').classList.remove('on');document.body.style.overflow=''}
+document.getElementById('overlay').onclick=e=>{if(e.target.id==='overlay')closeModal()};
+['q','fCountry','fType','fTag'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+render();
+</script>
+</body></html>
